@@ -24,7 +24,7 @@ public class Calculator {
         private String procesor;
         private int ram;
         private boolean arePlacaVideo = false; // valori default
-        private boolean areBluetooth = false;
+         private boolean areBluetooth = false;
 
         // Constructor pentru parametrii obligatorii
         public Builder(String procesor, int ram) {

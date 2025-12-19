@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
         // Construim un calculator performant cu toate opțiunile
-        Calculator gamingPC = new Calculator.Builder("Intel i9", 32)
+         Calculator gamingPC = new Calculator.Builder("Intel i9", 32)
                 .setPlacaVideo(true)
                 .setBluetooth(true)
                 .build();
