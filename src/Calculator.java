@@ -31,7 +31,7 @@ public class Calculator {
             this.procesor = procesor;
             this.ram = ram;
         }
-
+// add 2 comments
         // Metode pentru parametrii opționali (returnează "this" pentru chaining)
         public Builder setPlacaVideo(boolean arePlacaVideo) {
             this.arePlacaVideo = arePlacaVideo;
